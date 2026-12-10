@@ -28,14 +28,13 @@ foreach (Pracownik item in pracownicy)
         $"Wzrost: {item.Wzrost}\n");
 }
 
-List<Pracownik> pracownicy = [pracownik1, pracownik2, pracownik3, pracownik4];
-Pracownik pracownik5 = new Pracownik("Katarzyna", "Stopa", 35, 1.68);
-pracownicy.Add(pracownik5);
+List<Pracownik> pracownicy2 = [pracownik1, pracownik2, pracownik3, pracownik4];
+Pracownik pracownik0 = new Pracownik("Katarzyna", "Stopa", 35, 1.68);
+pracownicy.Add(pracownik0);
+Console.WriteLine(pracownicy[0].Wiek);
 
-Console.WriteLine(pracownicy[0].Imie);
-
-string json_lista = JsonSerializer.Serialize(pracownicy);
-File.WriteAllText("pracownicy.json", json_lista);
+string json_lista0 = JsonSerializer.Serialize(pracownicy);
+File.WriteAllText("pracownicy.json", json_lista0);
 Console.WriteLine("Serializacja zakoczona");
 
 string json_fromlista = File.ReadAllText("pracownicy.json");
@@ -43,15 +42,13 @@ List<Pracownik> pracownicy_fromjson = JsonSerializer.Deserialize<List<Pracownik>
 Console.WriteLine("Deserializacja zakończona");
 
 Console.WriteLine("Update:");
-ReadHouse("pracownicy.json");
 pracownicy_fromjson[0].Imie = "Janusz";
 File.WriteAllText("pracownicy.json", JsonSerializer.Serialize(pracownicy_fromjson));
 
 Console.WriteLine("Delete:");
-ReadHouse("pracownicy.json");
 pracownicy_fromjson.RemoveAt(1);
 File.WriteAllText("pracownicy.json", JsonSerializer.Serialize(pracownicy_fromjson));
-ReadHouse("pracownicy.json");
+
 
 
 
