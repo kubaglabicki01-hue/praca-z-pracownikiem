@@ -56,4 +56,37 @@ Console.WriteLine("3. Usuń pracownika");
 Console.WriteLine("4. Wyświetl listę pracowników");
 Console.WriteLine("5. Zakończ program");
 
+switch(Console.ReadLine())
+{
+    case "1":
+        Console.WriteLine("Dodawanie pracownika");
 
+
+
+        break;
+    case "2":
+        Console.WriteLine("Aktualizacja pracownika");
+
+
+        break;
+    case "3":
+        Console.WriteLine("Usuwanie pracownika");
+
+
+        break;
+    case "4":
+        Console.WriteLine("Wyświetlanie listy pracowników");
+
+
+        break;
+    case "5":
+        Console.WriteLine("Zakończenie programu");
+
+
+        break;
+    default:
+        Console.WriteLine("Nieprawidłowa opcja");
+
+
+        break;
+}
