@@ -2,13 +2,13 @@
 using System.Text.Json;
 using praca_z_pracownikiem;
 
-Pracownik pracownik1 = new Pracownik("Jan", "Jarzob", 30, 1.75);
+Pracownik pracownik1 = new Pracownik("Jan", "Jarzob", 30, 1.59);
 
 Pracownik pracownik2 = new Pracownik("Anna", "Penna", 25, 1.65);
 
-Pracownik pracownik3 = new Pracownik("Marek", "Proboszcz", 40, 1.80);
+Pracownik pracownik3 = new Pracownik("Marek", "Proboszcz", 40, 1.81);
 
-Pracownik pracownik4 = new Pracownik("Bozydar", "Kowalski", 28, 1.70);
+Pracownik pracownik4 = new Pracownik("Bozydar", "Kowalski", 28, 1.76);
 
 List<Pracownik> pracownicy = [pracownik1, pracownik2, pracownik3, pracownik4];
 Pracownik pracownik5 = new Pracownik("Katarzyna", "Stopa", 35, 1.68);
@@ -49,6 +49,11 @@ Console.WriteLine("Delete:");
 pracownicy_fromjson.RemoveAt(1);
 File.WriteAllText("pracownicy.json", JsonSerializer.Serialize(pracownicy_fromjson));
 
-
+Console.WriteLine("----Wybbierz opcje----");
+Console.WriteLine("1. Dodaj pracownika");
+Console.WriteLine("2. Zaktualizuj pracownika");
+Console.WriteLine("3. Usuń pracownika");
+Console.WriteLine("4. Wyświetl listę pracowników");
+Console.WriteLine("5. Zakończ program");
 
 
