@@ -1,0 +1,1 @@
+# praca z pracownikiem
